@@ -1,0 +1,18 @@
+[
+  {
+    "id": "admin_01",
+    "username": "admin",
+    "password": "12345",
+    "displayName": "Daisy Duyên Nguyễn",
+    "role": "admin",
+    "avatar": "https://ui-avatars.com/api/?name=Daisy+Duyen&background=f43f5e&color=fff"
+  },
+  {
+    "id": "admin_02",
+    "username": "admin1",
+    "password": "12345",
+    "displayName": "Ayumi Tấn Phát",
+    "role": "admin",
+    "avatar": "https://ui-avatars.com/api/?name=Ayumi+Phat&background=0ea5e9&color=fff"
+  }
+]
